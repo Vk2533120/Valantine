@@ -7,7 +7,7 @@ import FloatingHearts from "@/components/FloatingHearts";
 
 const NO_MESSAGES = [
   "Are you sure?",
-  "Pura soch lo?",
+  "Think it over completely?",
   "Don't break my heart...",
   "You’re breaking my heart!",
   "I’m gonna cry...",
