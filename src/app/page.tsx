@@ -8,7 +8,7 @@ import FloatingHearts from "@/components/FloatingHearts";
 const NO_MESSAGES = [
   "Are you sure?",
   "Pura soch lo?",
-  "Dil mat todo...",
+  "Don't break my heart...",
   "You’re breaking my heart!",
   "I’m gonna cry...",
   "Think again! 🥺",
@@ -122,10 +122,12 @@ export default function ValentineProposal() {
 
             <div className="mt-6 p-6 md:p-8 bg-white/60 rounded-2xl border border-pink-100 italic">
               <p className="font-serif text-2xl md:text-4xl text-gray-700 leading-relaxed drop-shadow-sm">
-                "Hazaaron mein kisi ko taqdeer aisi milti hai,<br />
-                Ek raanjha aur ek heer jaisi milti hai...<br />
-                Mubarak ho aapko yeh naya safar,<br />
-                Hume toh zindagi mein bas aapki kami milti hai."
+                "Well, I found a woman stronger than anyone I know<br />
+                She shares my dreams, I hope that, someday, I'll share her home
+<br />
+I found a love to carry more than just my secrets
+<br />
+To carry love, to carry children of our own"
               </p>
             </div>
 
@@ -135,7 +137,7 @@ export default function ValentineProposal() {
               transition={{ delay: 1 }}
               className="mt-8 text-pink-500 font-medium"
             >
-              See you on Feb 14th! 💌
+              Love You! 💌
             </motion.div>
           </motion.div>
         )}
